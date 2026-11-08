@@ -510,16 +510,16 @@
 <p>스트림즈 애플리케이션 개발 시 주로 사용되는 고수준 추상화 API입니다.<br />
 메시지 값을 기반으로 토픽 분기, 지난 10분간 들어온 데이터 수 집계 등이 가능합니다.</p>
 
-<p><mark>KStream</mark>
+<p><mark>KStream</mark><br />
 컨슈머처럼 토픽을 실시간으로 구독하고, 레코드를 순차적으로 하나씩 처리하는 비상태 스트림 처리 모델입니다.</p>
 
-<p><mark>KTable</mark>
+<p><mark>KTable</mark><br />
 토픽의 메시지 키 기준으로 가장 최신 값만 유지하는 상태 기반 테이블 모델입니다.<br />
 각 스트림즈 태스크가 일부 파티션 데이터를 로컬 상태 저장소에 Materialized View (구체화된 뷰) 로 저장합니다.<br />
 KTable 조인 시에는 반드시 코파티셔닝이 필요합니다.<br />
 KTable 데이터를 keyValueStore로 조회하면, 로컬 캐시처럼 키-값 상태 저장소로 활용 가능합니다.</p>
 
-<p><mark>GlobalKTable</mark>
+<p><mark>GlobalKTable</mark><br />
 토픽의 메시지 키 기준으로 가장 최신 값만 유지하는 전역 상태 기반 테이블 모델입니다.<br />
 각 스트림즈 태스크가 전체 파티션 데이터를 로컬 상태 저장소에 Materialized View (구체화된 뷰) 로 저장합니다.<br />
 조인 대상 테이블 파티션 수가 다르거나 코파티셔닝이 어려운 경우 사용하면 좋습니다.<br />
@@ -530,7 +530,7 @@ KTable 데이터를 keyValueStore로 조회하면, 로컬 캐시처럼 키-값 �
 스트림즈 DSL과 사용하면 KStream, KTable, GlobalKTable 개념도 연동할 수 있습니다.<br />
 메시지 값 종류에 따라 동적으로 토픽 전송, 일정한 시간 간격으로 데이터 처리 등이 가능합니다.</p>
 
-<p><mark>Processor 인터페이스</mark>
+<p><mark>Processor 인터페이스</mark><br />
 입력 데이터 처리 후 다음 프로세서로 데이터를 자동 전달하지 않고 직접 제어할 때 사용합니다.<br />
 ProcessorContext를 이용하면 필요한 시점에만 데이터를 전달할 수 있습니다.</p>
 
