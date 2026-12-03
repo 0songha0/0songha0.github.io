@@ -593,6 +593,8 @@ Character.isDigit('문자');
 // 프리미티브 타입 배열 char[]를 문자열로 변환
 char[] chars = {'H', 'e', 'l', 'l', 'o'};
 String str = String.valueOf(chars);
+또는
+String str = new String(chars);
 // 객체 타입 배열 Character[]는 String.valueOf로 문자열 변환이 안되므로,
 // char[] 등으로 변환 후 처리 필요
 
