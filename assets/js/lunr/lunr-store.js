@@ -1679,9 +1679,15 @@ var store = [{
         "url": "/op/2026-09-21-2",
         "teaser": null
       },{
-        "title": "인드로이드 스튜디오 설치 및 사용법",
+        "title": "안드로이드 스튜디오 설치 및 사용법",
         "excerpt":"안드로이드 스튜디오 설치 방법 안드로이드 스튜디오 설치 https://developer.android.com/studio 안드로이드 스튜디오 공식 홈페이지 첫화면에서 Android 스튜디오 Rabbit 2 다운로드 버튼 등을 누릅니다. 설치된 안드로이드 스튜디오를 실행하고, SDK를 PC에 설치하면 앱 개발이 가능하게 됩니다. 안드로이드 스튜디오 사용법 가상 휴대폰 생성 우측 Device Manager 메뉴 &gt; + 버튼 &gt; Create Virtual Device &gt;...","categories": ["app-dev"],
         "tags": [],
         "url": "/app-dev/2026-12-03-1",
+        "teaser": null
+      },{
+        "title": "구글 OAuth 설정 및 OAuth 클라이언트 등록 방법",
+        "excerpt":"Android 앱 개발 시, 아직 마켓에 올리기 전에는 구글 계정 연동을 통한 구글 드라이브 접근이 막혀있습니다. 앱이 사용자 비밀번호를 받지 않고, 구글로부터 인증 토큰을 받아 구글 드라이브에 접근하는 구글 표준 OAuth 로그인 방식을 이용하면 됩니다. OAuth 클라이언트 등록 방법 구글 Cloud OAuth 동의 화면 접근 https://console.cloud.google.com 위 링크에서 좌측 메뉴...","categories": ["app-dev"],
+        "tags": [],
+        "url": "/app-dev/2026-12-03-2",
         "teaser": null
       }]
