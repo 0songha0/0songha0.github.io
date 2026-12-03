@@ -1678,4 +1678,10 @@ var store = [{
         "tags": [],
         "url": "/op/2026-09-21-2",
         "teaser": null
+      },{
+        "title": "인드로이드 스튜디오 설치 및 사용법",
+        "excerpt":"안드로이드 스튜디오 설치 방법 안드로이드 스튜디오 설치 https://developer.android.com/studio 안드로이드 스튜디오 공식 홈페이지 첫화면에서 Android 스튜디오 Rabbit 2 다운로드 버튼 등을 누릅니다. 설치된 안드로이드 스튜디오를 실행하고, SDK를 PC에 설치하면 앱 개발이 가능하게 됩니다. 안드로이드 스튜디오 사용법 가상 휴대폰 생성 우측 Device Manager 메뉴 &gt; + 버튼 &gt; Create Virtual Device &gt;...","categories": ["app-dev"],
+        "tags": [],
+        "url": "/app-dev/2026-12-03-1",
+        "teaser": null
       }]
