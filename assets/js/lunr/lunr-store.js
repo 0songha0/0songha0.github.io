@@ -1086,9 +1086,9 @@ var store = [{
         "teaser": null
       },{
         "title": "프로그래머스 SQL 고득점 Kit 106문제 MySQL 풀이 (작성중)",
-        "excerpt":"프로그래머스 SQL 고득점 Kit 106문제 https://school.programmers.co.kr/learn/challenges?tab=sql_practice_kit 요즘 SQL 코딩테스트 문제도 종종 나와서 SQL 고득점 Kit을 MySQL로 풀어보았습니다. SQL 문제는 SELECT * FROM 테이블명을 주석으로 숨겨두고, 구현한 로직을 /* */로 감싸서 전체 데이터를 확인하며 검수하면 좋습니다. SELECT 33문제 풀이 조건에 맞는 도서 리스트 출력하기 SELECT BOOK_ID, DATE_FORMAT(PUBLISHED_DATE, \"%Y-%m-%d\") AS PUBLISHED_DATE FROM...","categories": ["python-java"],
+        "excerpt":"프로그래머스 SQL 고득점 Kit 106문제 https://school.programmers.co.kr/learn/challenges?tab=sql_practice_kit 요즘 SQL 코딩테스트 문제도 종종 나와서 SQL 고득점 Kit을 MySQL로 풀어보았습니다. SQL 문제는 SELECT * FROM 테이블명을 주석으로 숨겨두고, 구현한 로직을 /* */로 감싸서 전체 데이터를 확인하며 검수하면 좋습니다. SELECT 33문제 풀이 조건에 맞는 도서 리스트 출력하기 SELECT BOOK_ID, DATE_FORMAT(PUBLISHED_DATE, \"%Y-%m-%d\") AS PUBLISHED_DATE FROM...","categories": ["plan-design-db"],
         "tags": [],
-        "url": "/python-java/2024-06-13-1",
+        "url": "/plan-design-db/2024-06-13-1",
         "teaser": null
       },{
         "title": "자주 보이는 프로젝트 기술스택 개념 정리",
